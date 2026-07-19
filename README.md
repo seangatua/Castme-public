@@ -34,6 +34,7 @@ This repository is a **public showcase** of the project's architecture and selec
 - **Daily puzzle** — a new movie *and* a new TV puzzle every day, delivered timezone-aware.
 - **Reveal mechanic** — cast members are shown one at a time in reverse billing order (least-billed first), so the puzzle starts hard and eases as more recognizable faces appear.
 - **Full archive** — every past puzzle, gated behind a premium tier (recent days free).
+- **Connections** — a fourth daily mode (NYT Connections-style): sort a cast of actors into four hidden groupings, with mistakes tracked and its own archive.
 - **CastMe Bot** — a post-game breakdown, in the spirit of the NYT's WordleBot, that shows how an automated solver would have cracked the puzzle and grades the player's guesses against it.
 - **Hard mode, streak tracking, share cards, push notifications, and a full analytics layer.**
 
